@@ -1,0 +1,8 @@
+{
+  "name": "apex-legends-cheat-menu",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "n6va-a026"
+}
