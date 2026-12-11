@@ -1,0 +1,5 @@
+# apex-legends-cheat-menu gems (build 6dz7-b3412d)
+source "https://rubygems.org"
+
+gem "rspec"
+# e3cz-0c61
